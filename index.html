@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Syntax Analyzer</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header>
+    <h1>Syntax Analyzer for Balanced Delimiters</h1>
+    <p>Compiler Front-End Simulation</p>
+</header>
+
+<main>
+
+    <textarea id="codeInput" placeholder="Enter your code here..."></textarea>
+    <button id="analyzeBtn">Analyze Syntax</button>
+
+    <div class="output-section">
+        <h3>Result</h3>
+        <div id="result"></div>
+    </div>
+
+    <div class="output-section">
+        <h3>Highlighted Code</h3>
+        <pre id="highlightedCode"></pre>
+    </div>
+
+    <div class="token-section">
+        <h3>Tokens</h3>
+        <div id="tokens"></div>
+    </div>
+
+    <div class="stack-section">
+        <h3>Stack Visualization</h3>
+        <div id="stack"></div>
+    </div>
+
+</main>
+
+<script src="js/utils.js"></script>
+<script src="js/tokenizer.js"></script>
+<script src="js/parser.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>
